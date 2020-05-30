@@ -7,7 +7,7 @@ apt를 통해 설치된 패키지 저장소 : /var/cache/apt/archive/ 
 
 ### 1) sudo apt-get update :: 리눅스 패키지 리스트 최신화 
  
-* 리눅스는 인터넷에 있는 프로그램 리스트를  /etc/pat/source.list에 관리한다 
+* 리눅스는 인터넷에 있는 프로그램 리스트를  /etc/pat/source.list에 관리한다 <br>
  그리고 다운로드할때 source.list를 참조해서 다운로드한다.
 
 
