@@ -5,7 +5,7 @@ ls -l
 
 <br>
 
-<img src="https://github.com/wallahan/linux/blob/master/images/filepermession.png"></img><br>
+<img src="https://github.com/wallahan/linux/blob/master/images/filepermission.png"></img><br>
 <img src="https://github.com/wallahan/linux/blob/master/images/permission.png"></img><br>
 
 <br>
